@@ -56,6 +56,13 @@ Move binaries to /usr/local/bin and manuals:
 
 > `$ mv *.5 /usr/share/man/man5/` ??
 
+You may want to the sample xpdfrc file so you can customize the PDF:
+
+> `cp sample-xpdfrc /usr/local/etc/xpdfrc`
+
+> `vi /usr/local/etc/xpdfrc`
+
+
 
 
 
