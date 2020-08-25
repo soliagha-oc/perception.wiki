@@ -22,4 +22,5 @@ Check which version of Chrome you are using and download the appropriate [Chrome
 
 Unzip & move to /usr bin
 > `$ unzip chromedriver_mac64.zip
+
 mv chromedriver /usr/local/bin`
