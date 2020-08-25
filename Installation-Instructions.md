@@ -37,6 +37,29 @@ Unzip & move to /usr bin and make writeable:
 
 > `$ chmod +x /usr/local/bin/geckodriver`
 
+[Install NodeJS & NPM](https://osxdaily.com/2018/06/29/how-install-nodejs-npm-mac/) and install Google's Lighthouse
+> `$ npm install -g lighthouse`
+
+Download [Xpdf](https://www.xpdfreader.com/download.html) and uncompress files
+> `$ wget https://dl.xpdfreader.com/xpdf-tools-mac-4.02.tar.gz --no-check-certificate`
+
+> `$ tar -xvf xpdf-tools-mac-4.02.tar.gz`
+
+Move binaries to /usr/local/bin and manuals:
+> `$ cd xpdf-tools-mac-4.02/bin64`
+
+> `$ mv * /usr/local/bin/`
+
+> `$ cd ../doc`
+
+> `$ mv *.1 /usr/share/man/man1/`  ??
+
+> `$ mv *.5 /usr/share/man/man5/` ??
+
+
+
+
+
 
 
 
